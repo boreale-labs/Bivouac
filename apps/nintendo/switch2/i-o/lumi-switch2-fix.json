@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "lumi-switch2-fix",
+  "name": "Luminescent Platinum Switch 2 fix",
+  "summary": "Patches the Luminescent Platinum mod so that it runs on a Switch 2",
+  "category": "mods",
+  "repository": {
+    "id": 1488147906,
+    "name": "Panic0916/lumi-switch2-fix"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "lumi-switch2-fix.nro"
+    }
+  ],
+  "purposes": [
+    "game-patches"
+  ],
+  "needs": "kaiHEN, NX2 BreRun, Luminescent Platinum and your own Brilliant Diamond or Shining Pearl 1.3.0",
+  "warns": [
+    "copies"
+  ],
+  "know": "Tested by its author on one setup only",
+  "reviewed": "2027-01-02"
+}

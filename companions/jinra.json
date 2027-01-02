@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "jinra",
+  "name": "Jinra",
+  "summary": "Experimental Nintendo Switch and Switch 2 emulator, based on the Fritchii engine",
+  "category": "emulators",
+  "repository": {
+    "id": 1444187375,
+    "name": "JinWooPT/Jinra"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Jinra-2.0.3-Source.zip"
+    }
+  ],
+  "serves": [
+    "switch2",
+    "switch"
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2027-01-02"
+}

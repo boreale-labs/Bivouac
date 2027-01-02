@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "hbmenu-grid-themes",
+  "name": "hbmenu grid themes",
+  "summary": "Homebrew menu with grid-style themes",
+  "category": "launchers",
+  "repository": {
+    "id": 1517518472,
+    "name": "redraz/hbmenu-grid"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "hbmenu-S2.nro",
+      "install": {
+        "how": "file",
+        "to": "hbmenu.nro"
+      }
+    },
+    {
+      "console": "switch",
+      "file": "hbmenu-S1.nro",
+      "install": {
+        "how": "file",
+        "to": "hbmenu.nro"
+      }
+    }
+  ],
+  "purposes": [
+    "homebrew-menu"
+  ],
+  "needs": "kaiHEN on a Switch 2 or Atmosphère on a Switch",
+  "know": "It replaces the homebrew menu: keep a copy of the old one. The grid only shows with a theme",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "ounce-hbmenu",
+        "url": "https://github.com/ouncebrew/ounce-hbmenu"
+      },
+      "quote": "A fork of [hbmenu](https://github.com/ouncebrew/ounce-hbmenu) that adds support for grid-style themes.",
+      "source": "https://github.com/redraz/hbmenu-grid/blob/4d5db6bc849be0173fe75bc8788b6757cf248ddf/README.md?plain=1#L6",
+      "adds": "Grid-style themes, with 1080p backgrounds"
+    }
+  ],
+  "shots": [
+    "screenshots/grid-night.jpg",
+    "screenshots/grid-stock.jpg"
+  ],
+  "reviewed": "2027-01-02"
+}

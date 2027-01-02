@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ffd2-nx",
+  "name": "Final Fantasy Dimensions II",
+  "summary": "Runs the Android version of Final Fantasy Dimensions II, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1290708310,
+    "name": "NaGaa95/ffd2_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ffd2_nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "ffd2_nx2.nro"
+    }
+  ],
+  "needs": "Your own Android copy, version 1.0.7; kaiHEN on a Switch 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

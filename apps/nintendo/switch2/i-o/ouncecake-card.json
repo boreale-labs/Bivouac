@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "ouncecake-card",
+  "name": "OunceCake card dumper",
+  "summary": "Copies the RomFS and ExeFS of your own game card to the SD card",
+  "category": "files",
+  "repository": {
+    "id": 1464060697,
+    "name": "P529/OunceCake-kaiHEN"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ouncecake-card.nro"
+    }
+  ],
+  "purposes": [
+    "game-dumper"
+  ],
+  "needs": "kaiHEN 20261117b or newer",
+  "know": "Experimental: tested by its author on one Switch 2 with one game card",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "OunceCake",
+        "url": "https://github.com/misshexa66/OunceCake"
+      },
+      "quote": "This fork adds an experimental kaiHEN NRO (`kaihen/`).",
+      "source": "https://github.com/P529/OunceCake-kaiHEN/blob/f19d854dc0e7c9541846afdf7215285e7337d0b3/README.md?plain=1#L11",
+      "adds": "An app on the console that copies the inserted game card, without a computer"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

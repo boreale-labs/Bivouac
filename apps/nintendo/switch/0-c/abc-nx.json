@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "abc-nx",
+  "name": "After Burner Climax",
+  "summary": "Runs the Android version of After Burner Climax, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "arcade-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1290574522,
+    "name": "NaGaa95/abc_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "abc_nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "abc_nx2.nro"
+    }
+  ],
+  "needs": "Your own Android copy, version 0.1.7; kaiHEN on a Switch 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

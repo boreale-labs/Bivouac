@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "coi-nx",
+  "name": "Castle of Illusion",
+  "summary": "Runs the Android version of Castle of Illusion, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1284642417,
+    "name": "NaGaa95/coi_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "coi_nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "coi_nx2.nro"
+    }
+  ],
+  "needs": "Your own Android copy, version 1.4.5; kaiHEN on a Switch 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

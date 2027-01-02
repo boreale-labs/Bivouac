@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "oot-switch2-save-editor",
+  "name": "Ocarina of Time Switch 2 Save Editor",
+  "summary": "Edits the save of Ocarina of Time for the Switch 2 on a computer",
+  "category": "saves",
+  "repository": {
+    "id": 1451383944,
+    "name": "dlr-developer/the-legend-of-zelda-ocarina-of-time-switch-2-save-editor"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "OOT-Switch2-Save-Editor-v*-windows.zip"
+    },
+    {
+      "runs_on": "macos"
+    },
+    {
+      "runs_on": "linux"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "know": "It finds emulator saves by itself; for a console's save, choose its folder",
+  "reviewed": "2027-01-02"
+}

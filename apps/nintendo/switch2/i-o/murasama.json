@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "murasama",
+  "name": "Murasama",
+  "summary": "Runs Metal Gear Rising: Revengeance (Xbox 360), recompiled, from your own copy",
+  "category": "games",
+  "repository": {
+    "id": 1502064447,
+    "name": "RAM-1EL/murasama"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Murasama-*.zip"
+    }
+  ],
+  "needs": "kaiHEN, and your own Xbox 360 copy of Metal Gear Rising: Revengeance",
+  "warns": [
+    "game"
+  ],
+  "know": "Experimental: its author warns of risks up to bricking the console",
+  "reviewed": "2027-01-02"
+}

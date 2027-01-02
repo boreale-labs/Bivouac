@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "switch-game-patches-kompas9",
+  "name": "Switch Game Patches",
+  "summary": "Game-specific patches for Switch and Switch 2 games, tested with Lichii",
+  "category": "mods",
+  "purposes": [
+    "frame-rate",
+    "game-patches"
+  ],
+  "repository": {
+    "id": 1448050921,
+    "name": "Kompas9/Switch-Game-Patches"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Fire-Emblem-Fortunes-Weave-Ultrawide-3440x1440-v1.2.zip"
+    }
+  ],
+  "needs": "Your own copy of Fire Emblem: Fortune's Weave 1.1.0",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

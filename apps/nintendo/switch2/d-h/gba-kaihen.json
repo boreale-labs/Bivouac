@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "gba-kaihen",
+  "name": "GBA-kaiHEN",
+  "summary": "mGBA, a Game Boy Advance emulator, built for the Switch 2",
+  "category": "emulators",
+  "purposes": [
+    "emulator-game-boy"
+  ],
+  "repository": {
+    "id": 1457235896,
+    "name": "jackspence7/GBA-kaiHEN"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "mgba.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "warns": [
+    "copies"
+  ],
+  "know": "Only Pokemon Emerald was tried on a console, says its author",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "mgba"
+      ],
+      "quote": "Native mGBA for the Nintendo Switch 2, running as homebrew under kaiHEN.",
+      "source": "https://github.com/jackspence7/GBA-kaiHEN/blob/b1d64ba2977d641d343a82d1687c78286d62e4c6/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

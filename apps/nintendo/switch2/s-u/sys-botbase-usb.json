@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "sys-botbase-usb",
+  "name": "sys-botbase USB",
+  "summary": "Lets a computer send button presses and read a game's memory over a USB cable",
+  "category": "system",
+  "purposes": [
+    "remote-control",
+    "screen-capture",
+    "memory-editor"
+  ],
+  "repository": {
+    "id": 1521588906,
+    "name": "masagrator/sys-botbase-usb"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sys-botbase-usb.zip"
+    }
+  ],
+  "needs": "kaiHEN 1.0.0 or newer, a USB-C data cable and Python on a computer",
+  "know": "It cannot reach a game's heap on Switch 2",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "sys-botbase"
+      ],
+      "quote": "Based on `2.6-files-kill` of [masagrator/sys-botbase](https://github.com/masagrator/sys-botbase), `getVersion` returns `2.6.11`, and the new command `getPlatform` returns `switch` or `switch2`.",
+      "source": "https://github.com/masagrator/sys-botbase-usb/blob/d5c4594a39a536b790eb235dc219411820c387f8/README.md?plain=1#L87"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

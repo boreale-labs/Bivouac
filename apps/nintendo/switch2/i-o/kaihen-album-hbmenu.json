@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "kaihen-album-hbmenu",
+  "name": "kaiHEN with hbmenu from the Album",
+  "summary": "kaiHEN 1.0.0 where opening the Album opens the homebrew menu",
+  "category": "system",
+  "repository": {
+    "id": 1515818645,
+    "name": "Pyro1992/kaihen"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaiHEN-*-album-hbmenu*.zip"
+    }
+  ],
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware",
+    "homebrew-enabler"
+  ],
+  "know": "Experimental, made for its author's console. Apps must be rebuilt to open from the Album. It replaces hbmenu.nro",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "plus one change: **opening the Album opens hbmenu**, as on Switch 1.",
+      "source": "https://github.com/Pyro1992/kaihen/releases/tag/album-1.0.0-r2",
+      "adds": "Opens the homebrew menu from the Album"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

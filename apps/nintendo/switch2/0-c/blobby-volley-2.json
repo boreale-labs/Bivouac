@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "blobby-volley-2",
+  "name": "Blobby Volley 2",
+  "summary": "Blobby Volley 2, an arcade volleyball game",
+  "category": "games",
+  "purposes": [
+    "arcade-game"
+  ],
+  "repository": {
+    "id": 1469275818,
+    "name": "Galebourn/BV2SW2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "blobby-volley-2-switch-2-edition-v*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "LAN and online play are untested",
+  "reviewed": "2027-01-02"
+}

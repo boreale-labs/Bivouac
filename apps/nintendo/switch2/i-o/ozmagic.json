@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "ozmagic",
+  "name": "ozMagic",
+  "summary": "Searches, changes and freezes a Switch 2 game's memory from a Windows PC or an Android phone",
+  "category": "mods",
+  "purposes": [
+    "memory-editor",
+    "cheats"
+  ],
+  "repository": {
+    "id": 1507713400,
+    "name": "DidierSardine/ozMagic"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ozMagic-*-sdcard.zip"
+    }
+  ],
+  "needs": "kaiHEN, and a Windows PC or an Android phone on the same network",
+  "know": "Stay offline while memory is changed: an online game can get you banned",
+  "risks": [
+    {
+      "kind": "security",
+      "what": "No password: anyone on your network can read and change the game's memory",
+      "protect": "Use it only on a network you trust, and never forward its port",
+      "quote": "The server on TCP port 7331 has no password",
+      "source": "https://github.com/DidierSardine/ozMagic/blob/66890a4731e4b3872024709fca5fccf7549e664c/README.md?plain=1#L75",
+      "date": "2027-01-02"
+    }
+  ],
+  "shots": [
+    "docs/images/search.png",
+    "docs/images/ar-codes.png"
+  ],
+  "reviewed": "2027-01-02"
+}

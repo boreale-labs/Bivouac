@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "aw-nx2",
+  "name": "aw-nx2",
+  "summary": "Call of Duty: Advanced Warfare rebuilt from the user's own Xbox 360 discs",
+  "category": "games",
+  "purposes": [
+    "shooter-game"
+  ],
+  "repository": {
+    "id": 1477078616,
+    "name": "HDErick/aw-nx2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "aw-nx2.nro"
+    }
+  ],
+  "needs": "kaiHEN, your own Advanced Warfare discs and a Windows PC to build the game",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "kaidump-kraibse",
+  "name": "KaiDump (FAT32 split)",
+  "summary": "KaiDump that splits large NUP exports for FAT32 cards",
+  "category": "files",
+  "purposes": [
+    "game-dumper"
+  ],
+  "repository": {
+    "id": 1468980494,
+    "name": "kraibse/KaiDump"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "KaiDump.nro"
+    }
+  ],
+  "needs": "kaiHEN 20261117b or newer",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "kaidump"
+      ],
+      "adds": "Splits large NUP exports into parts for FAT32 cards",
+      "quote": "feat(nup): add FAT32 multi-part split and live progress detail",
+      "source": "https://github.com/kraibse/KaiDump/commit/d0c1bbadaf8ba8e8628ac2ea30428ba1d49b9392"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

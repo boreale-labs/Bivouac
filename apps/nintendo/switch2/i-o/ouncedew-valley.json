@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "ouncedew-valley",
+  "name": "OunceDew Valley",
+  "summary": "Runs the Steam macOS version of Stardew Valley on the Switch 2, with SMAPI mods",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1485034446,
+    "name": "DylanStrine/OunceDew-Valley"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "OunceDew-Valley-*.zip"
+    }
+  ],
+  "needs": "kaiHEN, and your own Steam copy of Stardew Valley 1.6.15 (macOS version)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

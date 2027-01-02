@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "cheeky-nands",
+  "name": "cheeky-nands",
+  "summary": "Dumps the console's internal memory partitions to the SD card or to a computer",
+  "category": "system",
+  "repository": {
+    "id": 1470739914,
+    "name": "s8n/cheeky-nands"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "cheeky-nands-switch2.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "know": "The user data partition is 256 GB and stays encrypted",
+  "shots": [
+    {
+      "path": ".github/assets/screenshot.webp",
+      "version": "v0.1"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

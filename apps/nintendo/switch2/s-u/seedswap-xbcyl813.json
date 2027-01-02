@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "seedswap-xbcyl813",
+  "name": "SeedSwap (xbcyl813)",
+  "summary": "Fork of SeedSwap with unmerged fixes and a Chinese interface",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "home-shortcuts"
+  ],
+  "repository": {
+    "id": 1512185397,
+    "name": "xbcyl813/SeedSwap"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "seedswap.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "warns": [
+    "copies"
+  ],
+  "know": "A personal, unofficial build; its author advises going back to SeedSwap once the fixes are merged there.",
+  "risks": [
+    {
+      "kind": "brick",
+      "what": "It can, in rare cases, stop the console from starting for good",
+      "protect": "Back up the console first",
+      "quote": "SeedSwap can brick your console.",
+      "source": "https://github.com/xbcyl813/SeedSwap/blob/f936f52cfac647502ef51ea17677ddeae4430f4b/README.en.md?plain=1#L47",
+      "date": "2027-01-02"
+    },
+    {
+      "kind": "security",
+      "what": "Nintendo can ban a console that has games it did not sign",
+      "protect": "Keep the console offline",
+      "quote": "Nintendo can ban your console.",
+      "source": "https://github.com/xbcyl813/SeedSwap/blob/f936f52cfac647502ef51ea17677ddeae4430f4b/README.en.md?plain=1#L51",
+      "date": "2027-01-02"
+    }
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "seedswap"
+      ],
+      "adds": "Adds four fixes not merged upstream and a Chinese or English interface",
+      "quote": "The `my-patched` branch of this fork is based on upstream [Hinoaaaaaf212/SeedSwap](https://github.com/Hinoaaaaaf212/SeedSwap) **v1.13.0**",
+      "source": "https://github.com/xbcyl813/SeedSwap/blob/f936f52cfac647502ef51ea17677ddeae4430f4b/README.en.md?plain=1#L7"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "images/library.png",
+    "images/convert.png",
+    "images/saves.png"
+  ]
+}

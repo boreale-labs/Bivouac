@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "pico-dualsense-switch-bridge",
+  "name": "Pico DualSense Switch Bridge",
+  "summary": "Lets a DualSense play on a Switch 2 through a Raspberry Pi Pico 2 W",
+  "category": "controllers",
+  "repository": {
+    "id": 1313983754,
+    "name": "thsrhwk01/Pico-DualSense-Switch-Bridge"
+  },
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "pico-dualsense-switch-bridge-v*.uf2"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "A Raspberry Pi Pico 2 W, a DualSense, and wired Pro Controller communication turned on",
+  "know": "The author says gyro is unusable for now on the console",
+  "reviewed": "2027-01-02"
+}

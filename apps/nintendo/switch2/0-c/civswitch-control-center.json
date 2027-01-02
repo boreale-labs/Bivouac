@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "civswitch-control-center",
+  "name": "CivSwitch Control Center",
+  "summary": "Exports the Civilization VII save, shows controller input and receives payloads, over CivSwitch",
+  "category": "system",
+  "repository": {
+    "id": 1443265447,
+    "name": "MatthewKuKanich/CivSwitch-ControlCenter"
+  },
+  "purposes": [
+    "save-manager",
+    "controller-tester",
+    "payload-loader"
+  ],
+  "files": [
+    {
+      "console": "switch2",
+      "file": "CivSwitch-Control-Center-v*.zip"
+    },
+    {
+      "console": "switch",
+      "file": "CivSwitch-Control-Center-v*.zip"
+    }
+  ],
+  "needs": "A CivSwitch Remote JS Loader on Civilization VII, and a computer with Python on the same network",
+  "know": "Payload Mode runs whatever JavaScript is sent to it, with no sandbox",
+  "reviewed": "2027-01-02"
+}

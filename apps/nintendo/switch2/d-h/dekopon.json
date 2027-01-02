@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "dekopon",
+  "name": "Dekopon",
+  "summary": "Nintendo 3DS emulator based on Azahar",
+  "category": "emulators",
+  "repository": {
+    "id": 1281514006,
+    "name": "PalindromicBreadLoaf/dekopon"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "dekopon-*-switch2.zip"
+    },
+    {
+      "console": "switch",
+      "file": "dekopon-switch1.nro",
+      "install": {
+        "how": "file",
+        "to": "switch/dekopon.nro"
+      }
+    }
+  ],
+  "purposes": [
+    "emulator-3ds"
+  ],
+  "needs": "Your own 3DS games, and kaiHEN on a Switch 2",
+  "know": "On a Switch 1 it also needs the uamrt.dnro module in /lib on the SD card",
+  "reviewed": "2027-01-02"
+}

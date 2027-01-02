@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "sw2xbox",
+  "name": "SW2XBOX",
+  "summary": "Original Xbox emulator",
+  "category": "emulators",
+  "repository": {
+    "id": 1520980290,
+    "name": "Rodpad/SW2XBOX"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "sw2xbox.nro"
+    }
+  ],
+  "purposes": [
+    "emulator-xbox"
+  ],
+  "needs": "kaiHEN, and your own Xbox games as .iso or .xiso images",
+  "warns": [
+    "fetches"
+  ],
+  "know": "In alpha: some games don't start or run badly, and most are untested",
+  "shots": [
+    "docs/screenshot.png"
+  ],
+  "reviewed": "2027-01-02"
+}

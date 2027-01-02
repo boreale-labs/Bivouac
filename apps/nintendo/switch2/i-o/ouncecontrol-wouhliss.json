@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "ouncecontrol-wouhliss",
+  "name": "OunceControl (wouhliss)",
+  "summary": "Uses PlayStation, Xbox and other controllers on a Switch 2",
+  "category": "controllers",
+  "purposes": [
+    "usb-controllers",
+    "bluetooth-controllers",
+    "button-remapping"
+  ],
+  "repository": {
+    "id": 1517337878,
+    "name": "wouhliss/OunceControl"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "OunceControl-kaiHEN.zip"
+    }
+  ],
+  "needs": "The latest kaiHEN release, on system 23.0.1",
+  "know": "Retail game rumble does not work. Do not use it with games on a USB drive.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ouncecontrol"
+      ],
+      "adds": "Gives its plugin a larger stack, idles on other system versions and hides addresses in its log",
+      "quote": "Harden stack use, BLE identities, system version and debug.log",
+      "source": "https://github.com/wouhliss/OunceControl/commit/eb76f7a3c43129594bb034f10b7e90a0983af41d"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

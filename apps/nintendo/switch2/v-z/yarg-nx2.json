@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "yarg-nx2",
+  "name": "YARG-NX2",
+  "summary": "YARG v0.15.0, a rhythm game, built from its official Windows version",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1517406263,
+    "name": "fernandocrl/YARG-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "YARG-NX2-?.?.zip"
+    }
+  ],
+  "needs": "kaiHEN, YARG's official Windows build (v0.15.0) and your own songs",
+  "know": "A prerelease: it does not hold 60 frames a second yet",
+  "reviewed": "2027-01-02"
+}

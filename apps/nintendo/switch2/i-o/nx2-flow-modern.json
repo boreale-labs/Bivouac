@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "nx2-flow-modern",
+  "name": "nx2-flow modern",
+  "summary": "nx2-flow with a new 1080p menu and file transfer over USB",
+  "category": "launchers",
+  "purposes": [
+    "game-picker",
+    "usb-transfer"
+  ],
+  "repository": {
+    "id": 1517798244,
+    "name": "kvell36/nx2-flow"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nx2-flow-*-modern*.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "warns": [
+    "copies",
+    "keys"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "nx2-flow"
+      ],
+      "adds": "A new 1080p menu interface and file transfer over USB",
+      "quote": "menu: native 1080p Rust GLES2 modern UX rewrite and Switch 2 USB MTP",
+      "source": "https://github.com/kvell36/nx2-flow/commit/49c3c43beabaf5142ec29d50a3aa187d4b25e0e0"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "docs/images/modern-coverflow.png",
+    "docs/images/modern-compact.png",
+    "docs/images/modern-docket.png"
+  ]
+}

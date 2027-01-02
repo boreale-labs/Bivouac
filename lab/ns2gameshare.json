@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ns2gameshare",
+  "name": "NS2GameShare",
+  "summary": "Joins a Switch 2's GameShare from a Windows computer",
+  "category": "streaming",
+  "repository": {
+    "id": 1450138396,
+    "name": "mizuyoukanao/NS2GameShare"
+  },
+  "consoles": [
+    "switch2"
+  ],
+  "works": [
+    "Video, audio, controllers, keyboard and mouse on the computer"
+  ],
+  "missing": [
+    "Host signatures are not verified",
+    "No USB Wi-Fi dongle support: an ESP32 bridge is needed",
+    "No Android client"
+  ],
+  "quote": "Nintendo Switch 2 GameShare Client PoC",
+  "source": "https://github.com/mizuyoukanao/NS2GameShare",
+  "know": "Needs an ESP32 bridge, your own prod.keys and the GameShare passphrase",
+  "warns": [
+    "keys",
+    "firmware"
+  ],
+  "reviewed": "2027-01-02"
+}

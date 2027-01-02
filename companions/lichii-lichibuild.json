@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "lichii-lichibuild",
+  "name": "lichii",
+  "summary": "Switch and Switch 2 emulator with a Mod Store, native HOME Menu boot and ASTC handling",
+  "category": "emulators",
+  "repository": {
+    "id": 1473277194,
+    "name": "lichibuild/lichii"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "lichii-build-386.zip"
+    }
+  ],
+  "serves": [
+    "switch2",
+    "switch"
+  ],
+  "warns": [
+    "emulates"
+  ],
+  "reviewed": "2027-01-02"
+}

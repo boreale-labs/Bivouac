@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "moonlight-nx2-netbird",
+  "name": "Moonlight NX2 for NetBird",
+  "summary": "Streams PC games from Sunshine, with NetBird built in",
+  "category": "streaming",
+  "purposes": [
+    "pc-streaming",
+    "vpn"
+  ],
+  "repository": {
+    "id": 1516198765,
+    "name": "MentallyOverwhelmed/moonlight-nx2-netbird"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "moonlight-nx2.nro"
+    }
+  ],
+  "needs": "kaiHEN, and a PC running Sunshine",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "moonlight-nx2"
+      },
+      "adds": "A NetBird VPN client built in",
+      "quote": "Built upon **[moonlight-nx2](https://gitlab.com/Azkali/moonlight-nx2)** by",
+      "source": "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird/blob/f576d24162873c1435adcebaac4f10b2174fb355/README.md?plain=1#L5"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "netbird-ui-preview.png",
+    "src/rust/ui/tests/golden/configured.png",
+    "src/rust/ui/tests/golden/peers.png"
+  ]
+}

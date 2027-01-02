@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "cemu-nx2-nas",
+  "name": "Cemu-NX2 NAS",
+  "summary": "Wii U emulator that loads games from a NAS or PC, also over Tailscale",
+  "category": "emulators",
+  "purposes": [
+    "emulator-wii-u"
+  ],
+  "repository": {
+    "id": 1492047916,
+    "name": "Ltsmba/Cemu-NX2-NAS"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "cemu-nx2.nro"
+    }
+  ],
+  "needs": "kaiHEN, and your own Wii U games",
+  "warns": [
+    "copies",
+    "fetches",
+    "keys"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "cemu-nx"
+      ],
+      "adds": "Loads games from a NAS or PC over SMB, also through a built-in Tailscale",
+      "quote": "Launcher: Cemu NAS (1.5.0-NAS), Tailscale sign-in, SMB shares over the tailnet",
+      "source": "https://github.com/Ltsmba/Cemu-NX2-NAS/commit/dbc22b6ca8c5cebff3935bce4acbf44b4f3339f4"
+    }
+  ],
+  "shots": [
+    "docs/images/network-tailscale.png"
+  ],
+  "reviewed": "2027-01-02"
+}

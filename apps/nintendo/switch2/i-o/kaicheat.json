@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "kaicheat",
+  "name": "KaiCheat",
+  "summary": "Cheats for Switch 1 games on a Switch 2, with an in-game menu and a cheat downloader",
+  "category": "mods",
+  "purposes": [
+    "cheats"
+  ],
+  "repository": {
+    "id": 1487354546,
+    "name": "Bryce4643/KaiCheat"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaicheat-manager.nro"
+    }
+  ],
+  "needs": "kaiHEN with LayeredFS on",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2027-01-02"
+}

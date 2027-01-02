@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "kaihen-named-folders",
+  "name": "kaiHEN with named mod folders",
+  "summary": "kaiHEN 1.0.0 where a game's mod folder carries its title",
+  "category": "system",
+  "repository": {
+    "id": 1491510683,
+    "name": "onijuiku-rgb/kaihen"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaiHEN-*-named-folders*.zip"
+    }
+  ],
+  "unlocks": true,
+  "purposes": [
+    "custom-firmware",
+    "homebrew-enabler"
+  ],
+  "know": "It renames your mod folders by default; a tool writing to the plain folder then creates a second one that hides the first",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "This lets a game's folder carry its title",
+      "source": "https://github.com/onijuiku-rgb/kaihen/releases/tag/1.0.0-named-folders",
+      "adds": "Adds the game's title to the name of its mod folder"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

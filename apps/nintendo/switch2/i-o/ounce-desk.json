@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "ounce-desk",
+  "name": "OunceDesk",
+  "summary": "Remote desktop client for Windows (RDP) and macOS (VNC)",
+  "category": "streaming",
+  "repository": {
+    "id": 1466326551,
+    "name": "SHUAIGEGEGEGEGE/ounce-desk"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "OunceDesk.nro"
+    }
+  ],
+  "purposes": [
+    "remote-control"
+  ],
+  "needs": "kaiHEN, and a Windows PC or a Mac with remote access turned on",
+  "reviewed": "2027-01-02"
+}

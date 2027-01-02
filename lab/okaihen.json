@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "okaihen",
+  "name": "kaiHEN改変",
+  "summary": "Test build of a homebrew environment and minimal custom firmware for Switch 2",
+  "category": "system",
+  "consoles": [
+    "switch2"
+  ],
+  "repository": {
+    "id": 1475590553,
+    "name": "Doofenshmirtz-Homebrew-Incorporated/okaihen"
+  },
+  "works": [
+    "Starts hbmenu when a native game is opened with R held",
+    "Loads game mods from the SD card",
+    "Adds JIT support and a plugin runtime to kaiHEN's homebrew API"
+  ],
+  "missing": [
+    "A stable version: its author calls it a test build of their own, which might have bugs"
+  ],
+  "know": "It gives full access to the system: a malicious homebrew can brick the console",
+  "quote": "This is also a bleeding-edge/test build for me to try out dumb shit.",
+  "source": "https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen/blob/39c426315c1e76878dd04939b41a5de546da0a3d/README.md?plain=1#L8",
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "simple-mod-manager-oz",
+  "name": "SimpleModManager-oz",
+  "summary": "SimpleModManager for the Switch 2",
+  "category": "mods",
+  "purposes": [
+    "game-mods"
+  ],
+  "repository": {
+    "id": 1463500042,
+    "name": "Ludwigmk/SimpleModManager-oz"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "SimpleModManager.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "simple-mod-manager"
+      ],
+      "quote": "SimpleModManager is an homebrew app for the Nintendo Switch 2 \"CFW\" : kaiHEN.",
+      "source": "https://github.com/Ludwigmk/SimpleModManager-oz/blob/29c55ac3ba9502e75cff07ca5a94c7ba7499d411/README.md?plain=1#L5"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "screenshots/1.jpg",
+    "screenshots/2.jpg",
+    "screenshots/overlay/1.png"
+  ]
+}

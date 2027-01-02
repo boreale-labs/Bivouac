@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "talnx2",
+  "name": "TalNX2",
+  "summary": "Searches and edits a running game's memory and turns the finds into a cheat menu",
+  "category": "overlays",
+  "purposes": [
+    "cheats",
+    "memory-editor",
+    "debugger"
+  ],
+  "repository": {
+    "id": 1513138917,
+    "name": "Talixme/TalNX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "TalNX2-*.zip"
+    }
+  ],
+  "needs": "kaiHEN; a Windows PC to make your own cheats",
+  "shots": [
+    "docs/search.png"
+  ],
+  "reviewed": "2027-01-02"
+}

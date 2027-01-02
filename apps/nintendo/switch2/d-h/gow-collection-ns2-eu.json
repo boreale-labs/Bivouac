@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "gow-collection-ns2-eu",
+  "name": "God of War Collection for Switch 2 (Europe)",
+  "summary": "Runs the European PS Vita God of War Collection from your own copy",
+  "category": "games",
+  "repository": {
+    "id": 1513863983,
+    "name": "Pyro1992/GowCollectionNx2-EU"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "GowCollectionNx2-EU.zip"
+    }
+  ],
+  "needs": "kaiHEN, your own decrypted European Vita collection (PCSF00438) and a computer with Docker",
+  "warns": [
+    "game"
+  ],
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "GowCollectionNx2",
+        "url": "https://github.com/Hope-Goblin/GowCollectionNx2"
+      },
+      "quote": "This is a fork of [Hope Goblin's port](https://github.com/Hope-Goblin/GowCollectionNx2), which is made for the American version.",
+      "source": "https://github.com/Pyro1992/GowCollectionNx2-EU/blob/91e18282d94473f5977a9d2132e59796565fd122/README.md?plain=1#L5",
+      "adds": "Runs the European version of the game, with its texts and voices"
+    }
+  ],
+  "shots": [
+    "docs/menu1.jpg",
+    "docs/menu2.jpg"
+  ],
+  "reviewed": "2027-01-02"
+}

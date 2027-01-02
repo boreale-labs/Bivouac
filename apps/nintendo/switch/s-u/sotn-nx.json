@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "sotn-nx",
+  "name": "Castlevania: Symphony of the Night",
+  "summary": "Runs the Android version of Castlevania: Symphony of the Night, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1282736051,
+    "name": "NaGaa95/sotn_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "sotn.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "sotn_nx2.nro"
+    }
+  ],
+  "needs": "Your own Android copy, version 1.0.6; kaiHEN on a Switch 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

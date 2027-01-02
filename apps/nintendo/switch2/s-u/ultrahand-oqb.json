@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "ultrahand-oqb",
+  "name": "Ultrahand OQB",
+  "summary": "Ultrahand Overlay redesigned, with a card for the open game and overlays pinned per game",
+  "category": "overlays",
+  "purposes": [
+    "overlay-menu"
+  ],
+  "repository": {
+    "id": 1512894084,
+    "name": "ohquebacan/Ultrahand-OQB"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Ultrahand-OQB-Switch-2.zip"
+    }
+  ],
+  "needs": "kaiHEN",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "ultrahand-overlay"
+      ],
+      "adds": "A new design, a card for the open game, and overlays pinned per game",
+      "quote": "**Fijar en este juego**: con un juego abierto, pulsa Y sobre un overlay y elige «Fijar en este juego».",
+      "source": "https://github.com/ohquebacan/Ultrahand-OQB/blob/dd5d9eb1bf25e041a19512ce4736c5104ff123f8/README.md?plain=1#L12"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    ".pics/oqb.png",
+    ".pics/perfiles-oqb.png"
+  ]
+}

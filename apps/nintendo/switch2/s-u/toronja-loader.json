@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "toronja-loader",
+  "name": "Toronja Loader",
+  "summary": "Plays your own 3DS, DS and Game Boy games straight from their files",
+  "category": "emulators",
+  "repository": {
+    "id": 1501602010,
+    "name": "Olmectron/toronja-loader"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "toronja-loader-*-switch2.zip"
+    },
+    {
+      "console": "switch",
+      "file": "toronja-loader-*-switch.zip"
+    }
+  ],
+  "purposes": [
+    "emulator-3ds",
+    "emulator-ds",
+    "emulator-game-boy"
+  ],
+  "needs": "kaiHEN on a Switch 2 or Atmosphère on a Switch",
+  "warns": [
+    "keys"
+  ],
+  "know": "Encrypted 3DS games need your own 3DS's keys; DS and Game Boy games are still in development",
+  "reviewed": "2027-01-02"
+}

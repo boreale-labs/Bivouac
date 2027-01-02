@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "civswitchfs-kaihen-safe-edition",
+  "name": "CivSwitchFS-kaiHEN Safe Edition",
+  "summary": "Sets up CivSwitchFS-kaiHEN from Windows, through an ESP32 board on an offline network",
+  "category": "system",
+  "repository": {
+    "id": 1482032926,
+    "name": "amariscalc/CivSwitchFS-kaiHEN-Safe-Edition"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "CivSwitchFS-kaiHEN-Safe-Edition-*.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "A Switch 2 with Civilization VII 1.0.0 on cartridge, and an ESP32 board",
+  "know": "Only the ESP32-S3 build has been used on hardware. Its author says the exploit is not risk-free.",
+  "reviewed": "2027-01-02"
+}

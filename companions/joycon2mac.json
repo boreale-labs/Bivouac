@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "joycon2mac",
+  "name": "JoyCon2Mouse",
+  "summary": "Uses a Nintendo Switch 2 Joy-Con as a keyboard controller on Mac",
+  "category": "controllers",
+  "repository": {
+    "id": 1029173962,
+    "name": "loyahdev/joycon2mac"
+  },
+  "files": [
+    {
+      "runs_on": "macos",
+      "file": "joycon2mouse.app.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "know": "Up to two Joy-Con 2 at a time; the project is archived",
+  "reviewed": "2027-01-02"
+}

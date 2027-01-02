@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "horizon-nx2",
+  "name": "Horizon for Switch 2",
+  "summary": "Plays Minecraft: Java Edition worlds on the Switch 2 with a program rewritten in Rust",
+  "category": "games",
+  "purposes": [
+    "sandbox-game"
+  ],
+  "repository": {
+    "id": 1464657936,
+    "name": "TaoEffects/horizon-nx"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "horizon-switch2-*.zip"
+    }
+  ],
+  "needs": "kaiHEN and your own Minecraft: Java Edition 26.3, prepared on a computer",
+  "warns": [
+    "game"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Horizon",
+        "url": "https://github.com/horizon-rust/horizon"
+      },
+      "quote": "Credits: Upstream [Horizon](https://github.com/horizon-rust/horizon) / [JohnUzoka/horizon-nx](https://github.com/JohnUzoka/horizon-nx)",
+      "source": "https://github.com/TaoEffects/horizon-nx/blob/d14b0ec0f8f90c55c38e34145f7d4e1714c786dc/README.md?plain=1#L24"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "docs/media/sunset.webp",
+    "docs/media/survival.webp",
+    "docs/media/nether.webp"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "ns2-emulator-manager",
+  "name": "NS2 Emulator Manager",
+  "summary": "Installs, updates and launches Switch 2 emulators on Windows",
+  "category": "launchers",
+  "repository": {
+    "id": 1448943438,
+    "name": "KaitonGxx/NS2-Emulator-Manager"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "NS2EmulatorManager.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "reviewed": "2027-01-02"
+}

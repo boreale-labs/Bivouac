@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "mmurecomp",
+  "name": "Mega Man Unlimited",
+  "summary": "Native port of the fan game Mega Man Unlimited, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1470202120,
+    "name": "mysterypaintwo/MMURecomp"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "mmu_recomp-*-switch2.zip"
+    }
+  ],
+  "needs": "kaiHEN, and your own copy of Mega Man Unlimited 1.3.1",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

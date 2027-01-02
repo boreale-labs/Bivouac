@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "xc2-pc-port",
+  "name": "XC2-PC-PORT",
+  "summary": "Recompiles Xenoblade Chronicles 2 (Switch 2 Edition) into a native PC game",
+  "category": "games",
+  "repository": {
+    "id": 1482913411,
+    "name": "leitoga/XC2-PC-PORT"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "Xenoblade2-Switch2-Port-Windows.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "Your own legal dump of the game (Switch 2 Edition v3.0.1)",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

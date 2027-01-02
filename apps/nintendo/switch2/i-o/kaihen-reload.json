@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "kaihen-reload",
+  "name": "KaiHEN Reload",
+  "summary": "Ultrahand overlay that reloads kaiHEN without restarting the console",
+  "category": "overlays",
+  "purposes": [
+    "overlay-menu"
+  ],
+  "repository": {
+    "id": 1519510252,
+    "name": "stevSTANY/kaihen-reload-overlay"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaihen-reload-*-for-kaihen-*.zip"
+    }
+  ],
+  "unlocks": true,
+  "needs": "kaiHEN 1.0.0 exactly, and Ultrahand",
+  "know": "The zip replaces kaiHEN's main file with a patched one; a kaiHEN update removes the patch.",
+  "relations": [
+    {
+      "kind": "needs",
+      "to": [
+        "kaihen"
+      ],
+      "quote": "You need [Ultrahand](https://github.com/ppkantorski/Ultrahand-Overlay) and kaiHEN **1.0.0**, not",
+      "source": "https://github.com/stevSTANY/kaihen-reload-overlay/blob/c9edb729451e862191e07c9aceb21ae51007d03f/README.md?plain=1#L41"
+    }
+  ],
+  "shots": [
+    {
+      "path": "images/overlay.png",
+      "version": "0.1.0"
+    },
+    {
+      "path": "images/menu.png",
+      "version": "0.1.0"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

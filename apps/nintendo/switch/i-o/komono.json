@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "komono",
+  "name": "Komono",
+  "summary": "Watches live and recorded TV from a KonomiTV server on your network",
+  "category": "media",
+  "purposes": [
+    "live-tv",
+    "media-server-client"
+  ],
+  "repository": {
+    "id": 1474349177,
+    "name": "Cememer/Komono"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "komono-switch1.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "komono-switch2.nro"
+    }
+  ],
+  "needs": "A KonomiTV server reachable over HTTPS; kaiHEN on a Switch 2",
+  "know": "Its interface and guide are in Japanese.",
+  "reviewed": "2027-01-02"
+}

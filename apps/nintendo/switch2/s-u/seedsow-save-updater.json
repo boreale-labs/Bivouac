@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "seedsow-save-updater",
+  "name": "Seedsow Save Injector",
+  "summary": "Writes the Seedsow Lullaby exploit save for the Artemis launcher, and updates kaiHEN",
+  "category": "system",
+  "repository": {
+    "id": 1484794365,
+    "name": "Shinygati/Seedsow-Save-Updater"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "seedsow-save-updater.nro"
+    }
+  ],
+  "unlocks": true,
+  "purposes": [
+    "exploit-launcher"
+  ],
+  "needs": "kaiHEN, a Seedsow Lullaby save (demo or full game) and an internet connection",
+  "warns": [
+    "fetches"
+  ],
+  "know": "It overwrites files in the chosen save: back it up first",
+  "reviewed": "2027-01-02"
+}

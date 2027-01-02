@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "local-update-tool-gamekey",
+  "name": "Local Update Tool (game-key cards)",
+  "summary": "Receives updates for an inserted game-key card from another console",
+  "category": "system",
+  "purposes": [
+    "game-updates"
+  ],
+  "repository": {
+    "id": 1481546373,
+    "name": "Kupie/local-update-tool"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "local-update-tool.nro"
+    }
+  ],
+  "needs": "kaiHEN, and a second console that has the update",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": [
+        "local-update-tool"
+      ],
+      "adds": "Receives updates for an inserted game-key card",
+      "quote": "This is a fork of [AlexTech01's Local Update Tool](https://github.com/AlexTech01/local-update-tool) specifically for receiving updates for inserted Switch 2 game-key cards.",
+      "source": "https://github.com/Kupie/local-update-tool/blob/555fb2f3674e979a26b595d9bdd81f0f26bde75d/README.md?plain=1#L3"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

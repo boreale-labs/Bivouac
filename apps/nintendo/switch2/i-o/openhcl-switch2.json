@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "openhcl-switch2",
+  "name": "OpenHCL for Switch",
+  "summary": "Hydra Castle Labyrinth, an action game, on a rebuilt engine",
+  "category": "games",
+  "purposes": [
+    "platform-game"
+  ],
+  "repository": {
+    "id": 1466587833,
+    "name": "mysterypaintwo/OpenHCL-Switch2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "OpenHCL.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "warns": [
+    "borrowed"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "openhcl-for-vita"
+      ],
+      "quote": "Switch 1 builds with libnx; Switch 2 builds with libounce. Both produce a homebrew `.nro`.",
+      "source": "https://github.com/mysterypaintwo/OpenHCL-Switch2/blob/a425a2d94fe1f78bba1559ba692a641d140af00f/README.md?plain=1#L6"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

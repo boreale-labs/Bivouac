@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ct-nx",
+  "name": "Chrono Trigger",
+  "summary": "Runs the Android version of Chrono Trigger, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1277555208,
+    "name": "NaGaa95/ct_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ct_nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "ct_nx2.zip"
+    }
+  ],
+  "needs": "Your own Android copy, version 2.1.5; kaiHEN on a Switch 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

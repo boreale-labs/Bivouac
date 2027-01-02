@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "id": "ounceshell-nand",
+  "name": "OunceShell with internal storage",
+  "summary": "File manager with FTP that also opens the console's internal storage",
+  "category": "files",
+  "repository": {
+    "id": 1463343685,
+    "name": "Simonko-912/ounceshell"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "ounceshell.nro"
+    },
+    {
+      "console": "switch",
+      "file": "ounceshell-switch1.nro"
+    }
+  ],
+  "purposes": [
+    "file-manager",
+    "ftp-server"
+  ],
+  "needs": "kaiHEN on a Switch 2 or Atmosphère on a Switch",
+  "know": "A wrong change to the internal storage can damage the console: back it up first",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "OunceShell",
+        "url": "https://github.com/kurumuz/ounceshell"
+      },
+      "quote": "Expose the built-in user storage (the NAND) as a device",
+      "source": "https://github.com/Simonko-912/ounceshell/commit/a879dc56ec8784cb62bb5d6523274069e2038c58",
+      "adds": "Opens the console's internal storage, beside the SD card"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

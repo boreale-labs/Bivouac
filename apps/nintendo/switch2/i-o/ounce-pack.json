@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "ounce-pack",
+  "name": "Ounce-Pack",
+  "summary": "Starter pack for kaiHEN on the Switch 2, with an app that keeps its programs up to date",
+  "category": "system",
+  "purposes": [
+    "homebrew-enabler",
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1521653012,
+    "name": "stevSTANY/Ounce-Pack"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Ounce-Pack-*-SD.zip"
+    }
+  ],
+  "unlocks": true,
+  "warns": [
+    "fetches"
+  ],
+  "needs": "A Switch 2 on firmware 23.0.1 and a way to start kaiHEN, not included",
+  "know": "Replaces files of the same name on the card. Its WebFile Manager has no password.",
+  "reviewed": "2027-01-02",
+  "shots": [
+    "images/application.png"
+  ]
+}

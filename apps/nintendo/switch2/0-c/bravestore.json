@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "bravestore",
+  "name": "BraveStore",
+  "summary": "Store that installs and updates Switch 2 homebrew from its authors' GitHub releases",
+  "category": "stores",
+  "purposes": [
+    "homebrew-store"
+  ],
+  "repository": {
+    "id": 1518610175,
+    "name": "ygecesefa/BraveStore"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "bravestore.nro"
+    }
+  ],
+  "needs": "kaiHEN",
+  "warns": [
+    "fetches"
+  ],
+  "reviewed": "2027-01-02"
+}

@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "switch2-nand-mtp",
+  "name": "Switch 2 NAND MTP",
+  "summary": "Backs up the console's internal memory to a Windows PC over USB, without writing to it",
+  "category": "system",
+  "repository": {
+    "id": 1510587483,
+    "name": "puppywang/switch2-nand-mtp"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "nand-mtp.nro"
+    }
+  ],
+  "needs": "kaiHEN, a Windows PC with the release's client and a USB 3 cable",
+  "know": "Its documentation is mostly in Chinese",
+  "reviewed": "2027-01-02"
+}

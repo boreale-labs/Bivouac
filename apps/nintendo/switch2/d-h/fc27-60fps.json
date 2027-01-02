@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "fc27-60fps",
+  "name": "FC 27 60 fps",
+  "summary": "Runs FC 27 at 60 fps on Switch 2 and changes its resolution",
+  "category": "mods",
+  "repository": {
+    "id": 1517456773,
+    "name": "dancarvajc/fc27-switch2-60fps"
+  },
+  "purposes": [
+    "frame-rate"
+  ],
+  "files": [
+    {
+      "console": "switch2",
+      "file": "FC27-60fps-*.zip"
+    }
+  ],
+  "needs": "kaiHEN, FC 27 version 1.8f, and SeedSwap unless you install the mod by hand",
+  "know": "Back up your save first. Menu settings are not kept after closing the game",
+  "reviewed": "2027-01-02",
+  "shots": [
+    "docs/menu.png"
+  ]
+}

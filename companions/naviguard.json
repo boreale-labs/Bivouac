@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "naviguard",
+  "name": "NaviGuard",
+  "summary": "Blocks Nintendo update and telemetry traffic for Switch and Switch 2 from a PC",
+  "category": "network",
+  "repository": {
+    "id": 1457111266,
+    "name": "jollylamblemon/NaviGuard"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "NaviGuard-v3.0.0.zip"
+    }
+  ],
+  "serves": [
+    "switch2",
+    "switch"
+  ],
+  "reviewed": "2027-01-02"
+}

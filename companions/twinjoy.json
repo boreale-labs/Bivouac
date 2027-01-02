@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "twinjoy",
+  "name": "TwinJoy",
+  "summary": "Stands in for Joy-Con 2 from an ESP32 board, to play on Switch 2 with keyboard and mouse",
+  "category": "controllers",
+  "repository": {
+    "id": 1496379496,
+    "name": "easyworld/TwinJoy"
+  },
+  "files": [
+    {
+      "runs_on": "board",
+      "file": "twinjoy-esp32c3-full.bin"
+    },
+    {
+      "runs_on": "board",
+      "file": "twinjoy-esp32s3-full.bin"
+    },
+    {
+      "runs_on": "board",
+      "file": "twinjoy-esp32c6-full.bin"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "An ESP32-C3, S3 or C6 board with 4 MB of flash or more",
+  "know": "Its documentation is in Chinese",
+  "reviewed": "2027-01-02"
+}

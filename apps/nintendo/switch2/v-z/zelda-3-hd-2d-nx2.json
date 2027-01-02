@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "zelda-3-hd-2d-nx2",
+  "name": "Zelda 3 HD-2D for Switch 2",
+  "summary": "Plays A Link to the Past as a 3D world with pixel art characters, from your own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1521613146,
+    "name": "BelmontSlayer/Zelda-3-HD-2D-NX2"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Zelda-3-HD-2D-NX2_v*.zip"
+    }
+  ],
+  "needs": "kaiHEN, and your own USA copy of A Link to the Past (.sfc or .smc)",
+  "warns": [
+    "game"
+  ],
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": {
+        "name": "Zelda 3 HD-2D",
+        "url": "https://github.com/promptnpray/zelda-a-link-to-the-past-3d-remaster"
+      },
+      "quote": "This is an unofficial fan port by [BelmontSlayer](https://gbatemp.net/members/belmontslayer.39479/) for the **Nintendo Switch 2**",
+      "source": "https://github.com/BelmontSlayer/Zelda-3-HD-2D-NX2/blob/45e237d594a4a22feb12ad8a54d8170d5937fd3a/README.md?plain=1#L24"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "docs/screenshots/title-after.jpg",
+    "docs/screenshots/master-sword-after.jpg",
+    "docs/screenshots/kakariko-after.jpg"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "kaidockperf-zaarourz",
+  "name": "kaiDockPerf (ZaarourZ)",
+  "summary": "Chooses per game how a Switch 2 behaves in handheld: docked or handheld mode and clocks",
+  "category": "overlays",
+  "purposes": [
+    "docked-mode"
+  ],
+  "repository": {
+    "id": 1504498121,
+    "name": "zaarourz321/kaiDockPerf"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "kaiDockPerf-*-SD.zip"
+    }
+  ],
+  "needs": "kaiHEN with LayeredFS, and Ultrahand for the overlay",
+  "know": "Live switching still needs checking on a console, says its author. Docked mode on battery uses more power.",
+  "relations": [
+    {
+      "kind": "fork_of",
+      "to": {
+        "name": "kaiDockPerf",
+        "url": "https://github.com/skyerday/kaiDockPerf"
+      },
+      "adds": "Adds a graphical app with per-game profiles, battery play and clock selection",
+      "quote": "Based on **[kaiDockPerf by skyerday](https://github.com/skyerday/kaiDockPerf)**.",
+      "source": "https://github.com/zaarourz321/kaiDockPerf/blob/2d64962b596095f0335a3a55faf15f56e2208cd1/README.md?plain=1#L5"
+    }
+  ],
+  "reviewed": "2027-01-02"
+}

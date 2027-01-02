@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "id": "mcswitchfs-kaihen",
+  "name": "MCSwitchFS-kaiHEN",
+  "summary": "Starts kaiHEN on a Switch 2 through Minecraft, installed once from a computer",
+  "category": "system",
+  "repository": {
+    "id": 1501154758,
+    "name": "CanadaBry/MCSwitchFS-kaiHEN"
+  },
+  "files": [
+    {
+      "runs_on": "windows",
+      "file": "MCSwitchFS-kaiHEN-v*.zip"
+    },
+    {
+      "runs_on": "macos",
+      "file": "MCSwitchFS-kaiHEN-v*.zip"
+    },
+    {
+      "runs_on": "linux",
+      "file": "MCSwitchFS-kaiHEN-v*.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "needs": "A Switch 2 on system 23.0.1, Minecraft with the bedROP loader, and Node.js 20 or later",
+  "know": "A failed run can brick the console for good. Read its page on brick risks first.",
+  "reviewed": "2027-01-02"
+}

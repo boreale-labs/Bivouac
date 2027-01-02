@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "id": "dusklight-ounce",
+  "name": "Dusklight Ounce",
+  "summary": "Plays Twilight Princess rebuilt for the Switch 2 and drawn with Vulkan, from your own disc image",
+  "category": "games",
+  "purposes": [
+    "role-playing-game"
+  ],
+  "repository": {
+    "id": 1505590435,
+    "name": "Tenno6/dusklight-ounce"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "dusklight.nro"
+    }
+  ],
+  "needs": "kaiHEN and a dump of your own Twilight Princess disc (GameCube USA, GZ2E01)",
+  "warns": [
+    "game"
+  ],
+  "know": "Early version; mods are untested. Installs to the same path as Dusklight NX2.",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "dusklight-nx"
+      ],
+      "quote": "Based on Alexgg1014's Switch 1 port,",
+      "source": "https://github.com/Tenno6/dusklight-ounce/blob/8296caefac0ef7c83e5db30a0a515ad7cef5e282/README.md?plain=1#L5"
+    }
+  ],
+  "reviewed": "2027-01-02",
+  "shots": [
+    "docs/images/v1/01-hyrule-field-epona.jpg",
+    "docs/images/v1/02-castle-town.jpg",
+    "docs/images/v1/08-twilit-essentials-boss-rush.png"
+  ]
+}

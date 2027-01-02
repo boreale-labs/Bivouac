@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "id": "ff4-3d-nx",
+  "name": "Final Fantasy IV 3D",
+  "summary": "Runs the Android version of Final Fantasy IV 3D, from the user's own copy",
+  "category": "games",
+  "purposes": [
+    "role-playing-game",
+    "android-games"
+  ],
+  "repository": {
+    "id": 1272895146,
+    "name": "NaGaa95/ff4_3d_nx"
+  },
+  "files": [
+    {
+      "console": "switch",
+      "file": "ff4_3d_nx.nro"
+    },
+    {
+      "console": "switch2",
+      "file": "ff4_3d_nx2.nro"
+    }
+  ],
+  "needs": "Your own Android copy, version 2.0.6; kaiHEN on a Switch 2",
+  "warns": [
+    "game"
+  ],
+  "reviewed": "2027-01-02"
+}

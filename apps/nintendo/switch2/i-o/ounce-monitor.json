@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "ounce-monitor",
+  "name": "Ounce-Monitor",
+  "summary": "Shows clocks, loads, temperatures and frame rate over a game",
+  "category": "overlays",
+  "purposes": [
+    "system-monitor"
+  ],
+  "repository": {
+    "id": 1520037748,
+    "name": "NaGaa95/Ounce-Monitor"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "Ounce-Monitor-*.zip"
+    }
+  ],
+  "needs": "kaiHEN 1.0.0 or later and Ultrahand 2.7.0 or later; Lite Salt for FPS and resolutions",
+  "relations": [
+    {
+      "kind": "port_of",
+      "to": [
+        "status-monitor"
+      ],
+      "quote": "based on [Status Monitor Overlay](https://github.com/masagrator/Status-Monitor-Overlay).",
+      "source": "https://github.com/NaGaa95/Ounce-Monitor/blob/0f1348186eee9ab863abcebd1d911522ad341d76/README.md?plain=1#L5"
+    }
+  ],
+  "shots": [
+    "images/full.png",
+    "images/mini.png"
+  ],
+  "reviewed": "2027-01-02"
+}

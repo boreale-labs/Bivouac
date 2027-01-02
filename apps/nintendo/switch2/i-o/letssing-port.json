@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "letssing-port",
+  "name": "Let's Sing 2026 port",
+  "summary": "Runs Let's Sing 2026 on a Switch 2 from the user's own dump",
+  "category": "games",
+  "purposes": [
+    "rhythm-game"
+  ],
+  "repository": {
+    "id": 1490594726,
+    "name": "leleletus/letssing-port"
+  },
+  "files": [
+    {
+      "console": "switch2",
+      "file": "LetsSing-Peanuts.nro"
+    }
+  ],
+  "needs": "kaiHEN on 23.0.1, your own Let's Sing 2026 dump and keys, and a PC",
+  "warns": [
+    "game",
+    "keys"
+  ],
+  "reviewed": "2027-01-02"
+}

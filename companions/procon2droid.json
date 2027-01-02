@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "procon2droid",
+  "name": "procon2droid",
+  "summary": "Adds Nintendo Switch 2 Pro Controller support to Android, with HD rumble",
+  "category": "controllers",
+  "repository": {
+    "id": 1207808961,
+    "name": "hapqe/procon2droid"
+  },
+  "files": [
+    {
+      "runs_on": "android",
+      "file": "procon2droid.zip"
+    }
+  ],
+  "serves": [
+    "switch2"
+  ],
+  "know": "Only wired USB is supported, not Bluetooth",
+  "reviewed": "2027-01-02"
+}
