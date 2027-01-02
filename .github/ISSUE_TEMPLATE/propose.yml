@@ -46,3 +46,10 @@ body:
         - label: It follows [the rules](https://github.com/boreale-labs/Bivouac/blob/main/docs/rules.md) (public source, files published by its author, nothing on the refused list).
           required: true
         - label: I am its author.
+  - type: checkboxes
+    id: campers
+    attributes:
+      label: Campers page
+      description: Optional, unticked by default. It adds your GitHub name to https://bivouac.boreale.dev/campers/ and to the sheet.
+      options:
+        - label: Name me on Bivouac's campers page.

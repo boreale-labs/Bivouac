@@ -74,3 +74,10 @@ body:
     attributes:
       label: Anything to add?
       description: Optional. The sheet leads here; this text is not copied onto it.
+  - type: checkboxes
+    id: campers
+    attributes:
+      label: Campers page
+      description: Optional, unticked by default. It adds your GitHub name to https://bivouac.boreale.dev/campers/ and to the sheet’s “Tried by” line. Your answer shows your account on the sheet either way.
+      options:
+        - label: Name me on Bivouac's campers page.

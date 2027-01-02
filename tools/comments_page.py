@@ -1,32 +1,15 @@
 """A sheet's comments: the frame site/assets/talk.js opens on the sheet's discussion (giscus), and the
 looks that mark its author in it (tools/comments.py says where the discussions are)."""
-import re
 from pathlib import Path
 
 from boreale_site import attribute
 
+from campers import authors, owner  # noqa: F401
 from site_parts import GITHUB, fold, link
 
 # The language giscus is asked for, by the page's own (its `lang`); the others are asked for as they are.
 FRAMED = {"en-US": "en", "es-419": "es", "fr-CA": "fr", "pt-BR": "pt", "zh-Hans": "zh-CN", "zh-Hant": "zh-TW"}
 LOOKS = "talk"      # assets/talk/: one file for each set of authors
-LOGIN = re.compile(r"[A-Za-z0-9-]{3,39}")
-
-
-def owner(app: dict) -> str:
-    """Who owns the repository the sheet is read from: the homebrew's author, as GitHub knows them."""
-    return app["repository"]["name"].split("/")[0]
-
-
-def authors(app: dict) -> list:
-    """The accounts shown as the homebrew's authors, in lower case: the repository's owner, those its sheet names beside
-    them with the project's own words (`authors`) and, for an organisation, which answers nothing itself, the accounts
-    its programs name as their author. Someone who only contributed is none of these."""
-    found = [owner(app), *(one["login"] for one in app.get("authors", []))]
-    if (app.get("owner") or {}).get("kind") == "organisation":
-        signed = [(program.get("said") or {}).get("author") or "" for file in app["files"] for program in file.get("programs") or []]
-        found += [name.strip() for line in signed for name in re.split(r"[,&/]| and ", line) if LOGIN.fullmatch(name.strip())]
-    return sorted({name.lower() for name in found})
 
 
 def look(app: dict) -> str:

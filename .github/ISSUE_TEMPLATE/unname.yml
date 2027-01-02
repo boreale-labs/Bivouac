@@ -1,0 +1,10 @@
+name: Take my name off
+description: Leave the campers page and the sheets’ “Tried by” and “Proposed by” lines.
+title: "Take my name off"
+labels: [unname]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit as it is. Your name leaves within a few minutes, for everything you opened before this. A box ticked on something newer counts again.
+        This does not delete your messages: an answer of "Works for me" still shows your account until you delete its discussion.

@@ -108,7 +108,7 @@ def counted(errors: list) -> list:
 
 # A sheet also reads the answers of "Works for me" (assets/works.js), and a sheet and a list the recommendations
 # (assets/likes.js): that host, there, and nothing more.
-ANSWERED = re.compile(rf"^([\w-]+/)?(app/\S*( \(whole\))?|apps/[\w-]+/index\.html): its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(camp_page.HOST)} {re.escape(works_page.HOST)}, not ")
+ANSWERED = re.compile(rf"^([\w-]+/)?(app/\S*( \(whole\))?|apps/[\w-]+/index\.html|campers/index\.html): its policy's connect-src is 'self' https://gateway\.umami\.is {re.escape(camp_page.HOST)} {re.escape(works_page.HOST)}, not ")
 
 
 def answered(errors: list) -> list:

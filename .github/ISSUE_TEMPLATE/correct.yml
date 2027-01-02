@@ -16,3 +16,10 @@ body:
       label: What is wrong, and where the right information can be read
     validations:
       required: true
+  - type: checkboxes
+    id: campers
+    attributes:
+      label: Campers page
+      description: Optional, unticked by default. It adds your GitHub name to https://bivouac.boreale.dev/campers/ and to the sheet.
+      options:
+        - label: Name me on Bivouac's campers page.

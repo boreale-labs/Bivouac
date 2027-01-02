@@ -36,7 +36,10 @@
       tried: said.tried[chosen.tried], result: said.result[chosen.result] };
     return `${base}&${Object.entries(fields).map(([key, value]) => `${key}=${encodeURIComponent(value)}`).join("&")}`;
   };
-  globalThis.works = { count, offered, address, RESULTS };
+  // Who asked to be named for this homebrew (tools/campers.py); its authors are not thanked for their own.
+  const thanked = (campers, app, kind) => (Array.isArray(campers) ? campers : [])
+    .filter((one) => one[kind]?.includes(app.id) && !app.authors?.includes(String(one.login).toLowerCase())).map((one) => one.login);
+  globalThis.works = { count, offered, address, thanked, RESULTS };
   if (typeof document === "undefined") return;
 
   const SHOWN = 6, OLDER = 8;
@@ -103,7 +106,7 @@
     });
   };
 
-  const show = (part, app, reports, systems) => {
+  const show = (part, app, reports, systems, campers) => {
     const lang = document.documentElement.lang || "en";
     const words = Object.fromEntries([...part.querySelector(".wk-words").content.querySelectorAll("[data-w]")].map((one) => [one.dataset.w, one.textContent]));
     const number = (value) => value.toLocaleString(lang);
@@ -145,6 +148,10 @@
       found.push(make("details", "wk-older", make("summary", "", filled("others", number(older))),
         make("ul", "wk-cards", ...before.slice(0, OLDER).map(({ console, version, reports: group }) => make("li", "wk-card", head(console, version), tally(group))))));
     }
+    for (const [kind, key] of [["tested", "tested_by"], ["proposed", "proposed_by"]]) {
+      const names = thanked(campers, app, kind);
+      if (names.length) found.push(make("p", "wk-campers", make("b", "", words[key]), ...names.map((name) => way(`https://github.com/${encodeURIComponent(name)}`, "wk-name", name))));
+    }
     part.querySelector(".wk-found").replaceChildren(...found);
     choices(part, app, systems, words);
   };
@@ -157,7 +164,7 @@
       const file = await answer.json();
       // Nowhere to answer yet, or a file of another shape: the sheet stays as if there were no such part.
       if (file.schema !== 1 || !file.open) return;
-      show(part, app, file.sheets[app.id], file.systems);
+      show(part, app, file.sheets[app.id], file.systems, file.campers);
       part.hidden = false;
       const asked = new URLSearchParams(location.search).get("tried");
       // A mission of "Help the camp" leads here for one console (`?tried=`): the choices open on it.

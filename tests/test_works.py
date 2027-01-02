@@ -42,7 +42,7 @@ class Reading(unittest.TestCase):
         for label in (*works.FIELDS.values(), works.TRIED_FIELD, *works.TRIED, *works.RESULTS):
             self.assertIn(label, form)
         self.assertEqual(works.NAMES, {name.replace("\u00a0", " "): console for console, name in CONSOLES.items()})
-        offered = re.findall(r'^        - "?([^"\n]+?)"?$', form, re.M)
+        offered = re.findall(r'^        - "?(?!label:)([^"\n]+?)"?$', form, re.M)
         # Each choice about the try starts empty: GitHub would otherwise show the first one as chosen.
         self.assertEqual(offered, [name.replace("\u00a0", " ") for name in CONSOLES.values()] + ["Choose one", *works.TRIED, "Choose one", *works.RESULTS])
 
