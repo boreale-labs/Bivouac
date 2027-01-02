@@ -1,0 +1,19 @@
+/* The campers page (campers_page.py): one card a person, one column on a telephone. */
+.cp-people { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: 1rem; list-style: none; padding: 0; margin: 0; }
+.cp-one { display: flex; gap: 0.9rem; align-items: flex-start; padding: 1.1rem; border: 1px solid var(--line); border-radius: 1rem; background: var(--surface); }
+.cp-one > div { min-width: 0; }
+.cp-one h2 { margin: 0 0 0.4rem; font-size: 1.15rem; overflow-wrap: anywhere; }
+.cp-initial { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; border: 2px solid var(--line); font-weight: 700; }
+.cp-one dl { margin: 0; }
+.cp-did { margin-top: 0.4rem; }
+.cp-did dt { font-size: 0.85rem; color: var(--muted); }
+.cp-did dd { display: flex; flex-wrap: wrap; gap: 0 0.9rem; margin: 0; }
+.cp-did dd a { display: inline-block; min-height: 24px; }
+.cp-none { text-align: center; max-width: 34rem; margin: 0 auto; }
+.cp-none .wk-flag { display: block; margin: 0 auto 0.75rem; }
+/* The flag of the empty page, as on a sheet (sheet.css). */
+.wk-flag { flex: none; width: 160px; height: 72px; }
+.wk-far { fill: color-mix(in srgb, var(--text) 9%, transparent); }
+.wk-near { fill: color-mix(in srgb, var(--text) 16%, transparent); }
+.wk-cloth { fill: var(--accent); }
+.wk-pole { fill: color-mix(in srgb, var(--text) 45%, transparent); }

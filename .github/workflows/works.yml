@@ -6,11 +6,14 @@ name: works
 on:
   discussion:
     types: [created, edited, deleted, transferred, category_changed]
+  # The campers (tools/campers.py): a box ticked or unticked, a name taken off.
+  issues:
+    types: [opened, edited, closed, reopened, labeled, unlabeled, deleted]
   schedule:
     - cron: "41 2 * * *"
   push:
     branches: [main]
-    paths: [ "tools/works.py", "tools/systems.py", "tools/systems.json", ".github/workflows/works.yml" ]
+    paths: [ "tools/works.py", "tools/campers.py", "collections/**", "apps/**", "site/summaries/**", "tools/systems.py", "tools/systems.json", ".github/workflows/works.yml" ]
   workflow_dispatch:
 
 permissions:
@@ -29,6 +32,8 @@ jobs:
     permissions:
       contents: write
       discussions: read
+      issues: read
+      pull-requests: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - env:
@@ -38,6 +43,8 @@ jobs:
           if git fetch -q --depth 1 origin data; then git show FETCH_HEAD:index.json > "$RUNNER_TEMP/index.json"; fi
           if git fetch -q --depth 1 origin works; then git show FETCH_HEAD:works.json > "$RUNNER_TEMP/before.json"; fi
           python3 tools/works.py "$RUNNER_TEMP/works.json" --index "$RUNNER_TEMP/index.json" --before "$RUNNER_TEMP/before.json"
+          # Who asked to be named. Out of reach, the list read last time stays.
+          if [ -f "$RUNNER_TEMP/index.json" ]; then python3 tools/campers.py "$RUNNER_TEMP/works.json" --index "$RUNNER_TEMP/index.json" || echo "::warning::the campers were not read"; fi
       # One commit, replaced each time, and left alone when nothing changed.
       - run: |
           blob=$(git hash-object -w "$RUNNER_TEMP/works.json")

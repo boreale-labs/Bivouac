@@ -277,6 +277,16 @@ Visitors say how a homebrew ran for them: console, version tried, system version
 - **Preferred** homebrews are counted from the camps shown, and only once there are ten (`ENOUGH`); each is in three at least (`SHARED_BY`). No count is shown before.
 - The form applies the label `camp`, which has to exist in the repository.
 
+## Campers
+
+`campers/` thanks those who help build Bivouac **and asked to be named**; a sheet's « Works for me » part says « Tried by » and « Proposed by » with the same names ([`tools/campers.py`](../tools/campers.py)).
+
+- **The box**, never ticked in advance, is on the forms that propose, correct and answer « Works for me », and in the pull request template (collections, translations, sheets). It names the contribution it is ticked on: a merged pull request, an issue that proposed a homebrew now listed, a correction closed as completed, an answer that still counts.
+- **Taking a name off**: untick the box, or open the form [`unname.yml`](../.github/ISSUE_TEMPLATE/unname.yml), which covers everything opened before it.
+- A homebrew's author is not thanked for their own: their page and badge already say who they are. Names are in alphabetical order, with no count and no ranking.
+- **No publication**: [`works.yml`](../.github/workflows/works.yml) adds `campers` and `collections` to `works.json` on the branch `works`, which the browser reads ([`assets/campers.js`](assets/campers.js)).
+- A « Works for me » answer shows its account on the sheet whether the box is ticked or not, as it is a public message of GitHub.
+
 ## Announcements
 
 What the maintainers write in the category **Announcements** of the Discussions, where GitHub lets them alone open one, shows on the site. While there is none, nothing shows.
