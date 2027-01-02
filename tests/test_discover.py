@@ -34,6 +34,12 @@ class Files(unittest.TestCase):
         self.assertEqual([one["name"] for one in discover.files(facts, {"ps5"})], ["lamp.elf"])
         self.assertEqual(discover.files(repository(release("v1", "lamp.exe")), {"switch", "ps4"}), [])
 
+    def test_an_archive_of_a_project_that_says_switch_2(self):
+        facts = repository(release("v1", "quake-1.0.zip", "quake-windows.zip", "quake-macos.7z"), name="a/ounze-quake")
+        self.assertEqual([one["name"] for one in discover.files(facts, {"switch2"})], ["quake-1.0.zip"])
+        self.assertEqual(discover.files(facts, {"switch"}), [])
+        self.assertEqual(discover.files(repository(release("v1", "quake-1.0.zip")), {"switch2"}), [])
+
 
 class Discover(unittest.TestCase):
     FACTS = {"a/lamp": repository(release("v1", "lamp.nro")), "a/desk": repository(release("v1", "desk.exe"), number=3, name="a/desk"),
@@ -102,6 +108,38 @@ class Discover(unittest.TestCase):
 
     def test_a_search_can_ask_for_what_moved(self):
         self.assertTrue(all(text.endswith(" pushed:>=2026-12-17") for _, text in discover.searches(datetime.date(2026, 12, 17))))
+
+    def test_the_switch_2_is_asked_with_its_forks_and_in_the_readmes(self):
+        asked = discover.searches(datetime.date(2026, 12, 17), ("switch2", "wii"))
+        switch2 = [text for console, text in asked if console == "switch2"]
+        self.assertTrue(all(" fork:true" in text for text in switch2))
+        self.assertIn("kaihen in:readme fork:true pushed:>=2026-12-17", switch2)
+        self.assertFalse(any("fork:true" in text for console, text in asked if console == "wii"))
+        self.assertFalse(any("in:readme in:" in text for text in switch2))
+        whole = discover.searches(datetime.date(2026, 12, 17), ("switch2", "wii"), ("switch2",))
+        self.assertEqual({console for console, text in whole if "pushed:" not in text}, {"switch2"})
+
+    def test_what_nobody_ruled_on_stays_in_the_list(self):
+        def one(number, downloads, version):
+            return {"repository": {"id": number, "name": f"a/{number}"}, "consoles": ["switch2"], "downloads": downloads,
+                    "files": [{"name": "a.nro", "version": version}]}
+        found = discover.kept([one(1, 5, "v2")], [one(1, 1, "v1"), one(2, 9, "v1"), one(3, 7, "v1")], {3})
+        self.assertEqual([(project["repository"]["id"], [file["version"] for file in project["files"]]) for project in found], [(2, ["v1"]), (1, ["v2"])])
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "found.json"
+            self.assertEqual(discover.before(path), [])
+            path.write_text(json.dumps({"schema": 1, "found": [one(1, 5, "v2")]}))
+            self.assertEqual(len(discover.before(path)), 1)
+            path.write_text(json.dumps({"schema": 2, "found": [one(1, 5, "v2")]}))
+            self.assertEqual(discover.before(path), [])
+
+    def test_the_switch_2_ones_past_the_first_are_listed_apart(self):
+        found = [{"repository": {"id": number, "name": f"a/{number}"}, "consoles": ["switch2" if number % 2 else "wii"], "about": "x",
+                  "downloads": 1000 - number, "stars": 0, "pushed": f"2026-12-{1 + number % 28:02}"} for number in range(600)]
+        text = discover.page(found, "2026-12-30")
+        self.assertIn("## Switch 2\n\n270 more", text)
+        self.assertEqual(text.split("## Switch 2")[1].count("| `a/"), discover.YOUNG)
+        self.assertLess(len(text), 65536)
 
     def test_a_week_looks_at_the_forks_of_every_homebrew(self):
         listed = [{"repository": {"id": number, "name": f"a/{number}"}} for number in range(100, 130)]

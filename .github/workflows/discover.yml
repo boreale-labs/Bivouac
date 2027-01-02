@@ -28,11 +28,26 @@ concurrency:
 jobs:
   search:
     runs-on: ubuntu-26.04
-    timeout-minutes: 60
+    timeout-minutes: 75
+    permissions:
+      contents: read
+      actions: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: Take the list of the run before
+        if: ${{ !inputs.names && !inputs.consoles }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=to-read&per_page=50" --jq '[.artifacts[]
+            | select((.expired | not) and .workflow_run.head_branch == "main" and .workflow_run.head_repository_id == .workflow_run.repository_id)][0].id // empty')
+          mkdir before
+          if [ -n "$id" ]; then
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > before/list.zip
+            unzip -q before/list.zip found.json -d before
+          fi
       - name: Look for them
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -45,14 +60,16 @@ jobs:
           if [ ${#names[@]} -gt 0 ]; then
             python3 tools/discover.py out --names "${names[@]}"
           else
-            python3 tools/discover.py out --days "$DAYS" ${consoles[@]:+--consoles "${consoles[@]}"}
+            all=()
+            [ ${#consoles[@]} -gt 0 ] || all=(--before before/found.json)
+            python3 tools/discover.py out --days "$DAYS" ${consoles[@]:+--consoles "${consoles[@]}"} "${all[@]}"
           fi
           cat out/found.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: found
+          name: ${{ (inputs.names || inputs.consoles) && 'found' || 'to-read' }}
           path: out/
-          retention-days: 7
+          retention-days: 30
 
   issue:
     needs: search
@@ -68,7 +85,7 @@ jobs:
           persist-credentials: false
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          name: found
+          name: to-read
           path: out
       - run: tools/found.sh out/found.md out/found.json
         env:

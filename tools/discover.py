@@ -4,11 +4,12 @@ by topic and by words, and kept when a release has a file for one of the
 consoles; with the forks of the homebrews in Bivouac that publish such a file and
 have commits of their own. Nothing it finds enters the index by itself.
 
-    tools/discover.py <out-dir> [--days <n>] [--names <owner/name>...]
+    tools/discover.py <out-dir> [--days <n>] [--before <found.json>] [--names <owner/name>...]
 
 Writes found.json (every one, the most downloaded first) and found.md, the
 first of them, for the issue tools/found.sh keeps. --days: only the projects
-that moved in that many days. --names: those, whatever they are about, in place
+that moved in that many days. --before: the list of the run before, whose unread projects stay in this one; with a
+file that is not there, the Switch 2 is searched since the beginning. --names: those, whatever they are about, in place
 of a search: an old project often has neither topic nor description; and the
 other consoles of what has a sheet. Otherwise, what has a sheet, was withdrawn, or was read and
 left out (left-out.json) is not named again. Needs GITHUB_TOKEN (public access
@@ -35,13 +36,14 @@ PAGE, PAGES = 100, 10               # GitHub gives the first thousand answers to
 PAUSE = 2.1                         # seconds between two searches: GitHub takes thirty a minute
 BATCH = 25                          # repositories in one request
 SHOWN = 60                          # those named in the issue
+YOUNG = 150                         # and of the Switch 2 ones after them: GitHub takes 65 536 characters in an issue
 FORKS, FORKS_SHOWN = 20, 40         # of one homebrew, the last that moved; those named in the issue
 WEEK = 7                            # the daily run looks at the forks of a seventh of the homebrews: for all of them, GitHub takes over twenty minutes
 FORKED_BATCH = 10                   # homebrews in one request for their forks
 TOPICS = {
     "switch": ("switch-homebrew", "nintendo-switch-homebrew", "switch-hacking", "libnx", "nx-homebrew", "atmosphere-nx", "tesla-overlay",
                "ultrahand", "ultrahand-overlay", "libtesla", "switchbrew", "horizon-os", "sysmodule", "devkita64", "nro"),
-    "switch2": ("nintendo-switch-2", "switch2-homebrew", "switch-2-homebrew"),
+    "switch2": ("nintendo-switch-2", "switch2-homebrew", "switch-2-homebrew", "switch2", "kaihen", "libounce"),
     "n3ds": ("3ds-homebrew", "3ds", "nintendo-3ds", "nintendo-3ds-homebrew", "citro2d", "citro3d", "libctru", "3ds-hacking", "luma3ds", "3dsx", "3gx", "ctrpluginframework", "devkitarm"),
     "nds": ("nds", "nds-homebrew", "nintendo-ds", "nintendo-ds-homebrew", "ds-homebrew", "libnds", "blocksds", "dsi-homebrew", "dsiware", "nintendo-dsi"),
     "wiiu": ("wiiu", "wii-u", "wiiu-homebrew", "wii-u-homebrew", "nintendo-wii-u", "wut", "wiiu-aroma", "wups", "wuhb"),
@@ -62,7 +64,8 @@ TOPICS = {
 }
 WORDS = {
     "switch": ("nintendo switch homebrew", "switch homebrew", "libnx", "switch sysmodule", "tesla overlay switch", "ultrahand overlay", "nintendo switch port", "atmosphere sysmodule"),
-    "switch2": ("switch 2 homebrew", "ns2 homebrew"),
+    "switch2": ("switch 2 homebrew", "ns2 homebrew", '"switch 2"', "kaihen", "ounce",
+                "kaihen in:readme", "libounce in:readme", "ounce nro in:readme"),    # Many have no topic and a few words.
     "n3ds": ("3ds homebrew", "nintendo 3ds", "3ds port", "for the 3ds", "libctru", "citro2d", "luma3ds plugin"),
     "nds": ("nintendo ds homebrew", "nds homebrew", "nintendo ds port", "dsi homebrew", "nintendo dsi", "libnds", "blocksds"),
     "wiiu": ("wii u homebrew", "wiiu homebrew", "wii u port", "wii u", "aroma plugin", "wii u plugin"),
@@ -81,6 +84,8 @@ WORDS = {
     "tizen": ("tizen tv", "tizenbrew", "samsung tizen", "samsung tv app"),
     "deck": ("decky plugin", "decky loader", "steam deck plugin"),
 }
+# The consoles whose homebrews are often forks (a port on someone else's code), which a search leaves out unless asked.
+WITH_FORKS = ("switch2",)
 # A release file of one of the consoles. An archive says nothing by its name: it counts, and a person looks.
 FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(zip|7z)$", re.IGNORECASE),
          "switch2": re.compile(r"\.nro$|(switch.?2|ns2|nx2|ounce).*\.(zip|7z)$", re.IGNORECASE),
@@ -101,6 +106,10 @@ FILES = {"switch": re.compile(r"\.(nro|ovl|nsp)$|(switch|nx|nro|atmosphere).*\.(
          "webos": re.compile(r"\.ipk$", re.IGNORECASE),
          "tizen": re.compile(r"\.(wgt|tpk)$", re.IGNORECASE),
          "deck": re.compile(r"decky.*\.zip$", re.IGNORECASE)}
+# A project that says it is for the Switch 2 often names its archive after itself alone: then any archive counts, but
+# one named for a computer or a phone.
+SWITCH2 = re.compile(r"switch[ _-]?2|(?<![a-z])(ns2|nx2|oun[cz]e)|kaihen", re.IGNORECASE)
+ARCHIVE = re.compile(r"^(?!.*(win(dows|32|64)?|linux|mac(os)?|osx|android)(?![a-z])).*\.(zip|7z)$", re.IGNORECASE)
 FACTS = """databaseId nameWithOwner description stargazerCount pushedAt isArchived isFork licenseInfo{spdxId} releases(first:5,orderBy:{field:CREATED_AT,direction:DESC}){totalCount
 nodes{tagName publishedAt isDraft isPrerelease releaseAssets(first:30){nodes{name size downloadCount}}}}"""
 QUERY = "r%d:repository(owner:%s,name:%s){" + FACTS + "}"
@@ -108,11 +117,13 @@ FORKED = "r%d:repository(owner:%s,name:%s){nameWithOwner forks(first:" + str(FOR
 AHEAD = "r%d:repository(owner:%s,name:%s){defaultBranchRef{compare(headRef:%s){aheadBy}}}"
 
 
-def searches(since: datetime.date | None, only: tuple = tuple(FILES)) -> list[tuple[str, str]]:
-    """What is asked of GitHub for these consoles: the console, and the search."""
-    moved = f" pushed:>={since}" if since else ""
-    return [(console, f"topic:{topic}{moved}") for console, topics in TOPICS.items() if console in only for topic in topics] + [
-        (console, f"{words} in:name,description{moved}") for console, several in WORDS.items() if console in only for words in several]
+def searches(since: datetime.date | None, only: tuple = tuple(FILES), whole: tuple = ()) -> list[tuple[str, str]]:
+    """What is asked of GitHub for these consoles: the console, and the search. Words are looked for in the name and the
+    description, unless they say where; `whole`: the consoles searched since the beginning, whatever `since` says."""
+    asked = [(console, f"topic:{topic}") for console, topics in TOPICS.items() if console in only for topic in topics] + [
+        (console, words if " in:" in words else f"{words} in:name,description") for console, several in WORDS.items() if console in only for words in several]
+    return [(console, text + (" fork:true" if console in WITH_FORKS else "") + (f" pushed:>={since}" if since and console not in whole else ""))
+            for console, text in asked]
 
 
 def search(text: str) -> list[dict]:
@@ -141,7 +152,8 @@ def together(query: str, asked: list[tuple], size: int) -> list[tuple[tuple, dic
         words = "{" + " ".join(query % (i, *map(json.dumps, (*name.split("/"), *more))) for i, (name, *more) in enumerate(batch)) + "}"
         try:
             answer = ask(f"{API}/graphql", {"query": words}).get("data") or {}
-        except (OSError, ValueError):
+        except (OSError, ValueError) as error:
+            print(f"::warning title=discover::GitHub did not give {len(batch)} repositories ({error})")
             continue
         found += [(one, answer[f"r{i}"]) for i, one in enumerate(batch) if answer.get(f"r{i}")]
     return found
@@ -188,11 +200,14 @@ def forks(listed: list[dict], known: set[int], since: datetime.date | None, only
 
 def files(repository: dict, consoles: set[str], like: str = "") -> list[dict]:
     """The files for these consoles in the newest release that has one. `like`: the pattern of another file that is for them."""
+    patterns = [FILES[console] for console in consoles]
+    if "switch2" in consoles and SWITCH2.search(f"{repository['nameWithOwner']} {repository['description']}"):
+        patterns.append(ARCHIVE)
     for release in filter(None, repository["releases"]["nodes"]):
         if release["isDraft"] or not release["publishedAt"]:
             continue
         kept = [{"name": asset["name"], "size": asset["size"], "downloads": asset["downloadCount"], "version": release["tagName"], "date": release["publishedAt"][:10]}
-                for asset in filter(None, release["releaseAssets"]["nodes"]) if fnmatchcase(asset["name"], like) or any(FILES[console].search(asset["name"]) for console in consoles)]
+                for asset in filter(None, release["releaseAssets"]["nodes"]) if fnmatchcase(asset["name"], like) or any(pattern.search(asset["name"]) for pattern in patterns)]
         if kept:
             return kept
     return []
@@ -203,10 +218,10 @@ def downloads(repository: dict) -> int:
     return sum(asset["downloadCount"] for release in filter(None, repository["releases"]["nodes"]) for asset in filter(None, release["releaseAssets"]["nodes"]))
 
 
-def discover(known: set[int], since: datetime.date | None, only: tuple = tuple(FILES)) -> list[dict]:
+def discover(known: set[int], since: datetime.date | None, only: tuple = tuple(FILES), whole: tuple = ()) -> list[dict]:
     """Every project worth a look, the most downloaded first."""
     met = {}
-    for console, text in searches(since, only):
+    for console, text in searches(since, only, whole):
         try:
             answers = search(text)
         except urllib.error.HTTPError as error:
@@ -251,9 +266,27 @@ def ranked(projects: list[dict], known: set[int], files: bool = True) -> list[di
     return sorted(found.values(), key=lambda one: (-one["downloads"], one["repository"]["name"].lower()))
 
 
+def before(path: Path) -> list[dict]:
+    """The list of the run before; none when there is no such file, or it has another shape."""
+    data = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+    return data["found"] if data.get("schema") == SCHEMA else []
+
+
+def kept(found: list[dict], earlier: list[dict], known: set[int]) -> list[dict]:
+    """Today's projects, and those of the list before that nobody has ruled on: a search for what moved in a few days
+    does not name them again, and they are still to be read. Of one in both, today's facts."""
+    new = {one["repository"]["id"] for one in found}
+    return ranked([*found, *(one for one in earlier if one["repository"]["id"] not in new)], known)
+
+
 def cell(text: str | None) -> str:
     """Someone else's words in a table: no link, no mention, no markup."""
     return re.sub(r"\s+", " ", re.sub(r"https?://\S+|[@|<>\[\]`*_#\\]", " ", text or "")).strip()[:120]
+
+
+def table(projects: list[dict]) -> str:
+    rows = [f"| `{one['repository']['name']}` | {', '.join(one['consoles'])} | {one['downloads']} | {one['stars']} | {one['pushed']} | {cell(one['about'])} |" for one in projects]
+    return "\n".join(["| Project | Looked for on | Downloads | Stars | Last change | In its words |", "|---|---|--:|--:|---|---|", *rows]) + "\n"
 
 
 def page(found: list[dict], today: str) -> str:
@@ -262,8 +295,11 @@ def page(found: list[dict], today: str) -> str:
     head = (f"Read on {today}: {len(found)} projects on GitHub have a file for one of the consoles and no sheet. The most downloaded come first.\n\n"
             "Nothing here was checked or accepted: being named says nothing for or against a project. A person reads each one with "
             "[the rules](docs/rules.md), then writes a sheet or adds it to `left-out.json`.\n\n")
-    rows = [f"| `{one['repository']['name']}` | {', '.join(one['consoles'])} | {one['downloads']} | {one['stars']} | {one['pushed']} | {cell(one['about'])} |" for one in found[:SHOWN]]
-    text = head + "\n".join(["| Project | Looked for on | Downloads | Stars | Last change | In its words |", "|---|---|--:|--:|---|---|", *rows]) + "\n"
+    text = head + table(found[:SHOWN])
+    # A console that has just opened: few downloads, so they would never be among the first.
+    young = sorted((one for one in found[SHOWN:] if "switch2" in one["consoles"]), key=lambda one: one["pushed"], reverse=True)
+    if young:
+        text += f"\n## Switch 2\n\n{len(young)} more that the Switch 2 searches met, the last changed first.\n\n" + table(young[:YOUNG])
     if not apart:
         return text
     rows = [f"| `{one['repository']['name']}` | `{one['fork_of']}` | {'?' if one['ahead'] is None else one['ahead']} | {one['downloads']} | {one['pushed']} | {cell(one['about'])} |" for one in apart[:FORKS_SHOWN]]
@@ -278,6 +314,7 @@ def main() -> int:
     parser.add_argument("--days", type=int)
     parser.add_argument("--consoles", nargs="+", choices=tuple(FILES), default=tuple(FILES))
     parser.add_argument("--names", nargs="+", metavar="OWNER/NAME")
+    parser.add_argument("--before", type=Path, metavar="FOUND.JSON")
     options = parser.parse_args()
     today = datetime.datetime.now(datetime.UTC).date()
     known = {sheet["repository"]["id"] for sheet in (*sheets.load(), *aside.load("companions"), *aside.load("lab"))} | sheets.withdrawn() | left_out()
@@ -289,7 +326,11 @@ def main() -> int:
         start = time.monotonic()
         apart, empty = forks(turn(sheets.load(), today) if since and options.days > WEEK else sheets.load(), known, since, options.consoles)
         print(f"{len(apart)} forks, after {time.monotonic() - start:.0f} s", flush=True)
-        found = ranked([*apart, *discover(known | empty, since, options.consoles)], known)
+        earlier = before(options.before) if options.before else []
+        whole = WITH_FORKS if options.before and not earlier else ()     # The first list: nothing to carry on from.
+        found = ranked([*apart, *discover(known | empty, since, options.consoles, whole)], known)
+        if earlier:
+            found = kept(found, earlier, known | empty)
         print(f"{len(found)} with the searches, after {time.monotonic() - start:.0f} s")
     options.out.mkdir(parents=True, exist_ok=True)
     (options.out / "found.json").write_text(json.dumps({"schema": SCHEMA, "date": str(today), "found": found}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
