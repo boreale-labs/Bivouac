@@ -552,3 +552,5 @@ blockquote.notes { padding: 0 0 0 24px; border-left: 2px solid var(--line); }
 .wk .wk-none { flex-direction: column; align-items: flex-start; gap: 12px; }
 @media (max-width: 56.25em) { .hero.sheet > .wk { margin-top: 20px; } }
 @media (max-width: 37.5em) { .wk { padding: 16px; border-radius: 18px; } }
+.wk-campers { display: flex; flex-wrap: wrap; gap: 0 10px; align-items: baseline; margin-top: 12px; font-size: 0.9375rem; }
+.wk-campers b { color: var(--muted); font-weight: 400; }

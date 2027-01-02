@@ -18,6 +18,7 @@ import json
 import re
 from pathlib import Path
 
+import campers
 import github
 import notes
 import systems
@@ -119,6 +120,8 @@ def report(body: str, app: dict | None = None, listed: dict | None = None) -> di
     else:
         firmware = system_of(said["firmware"], console, listed.get(console, []))
     found = {"console": console, "version": version, "result": result, "firmware": firmware}
+    if campers.named(body):
+        found["named"] = True
     if tried := TRIED.get(given.get(TRIED_FIELD, "")):
         found["tried"] = tried
     return found
