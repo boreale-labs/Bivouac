@@ -427,7 +427,7 @@
   const chips = all(".chip", filters).map((chip) => ({ chip, value: chip.querySelector("input").value, count: chip.querySelector("small") }));
 
   const read = () => ({
-    q: filters.elements.q.value.trim(), state: filters.elements.state?.checked ? "up" : "",
+    q: filters.elements.q.value.trim(), state: filters.elements.state?.checked ? "up" : "", asks: filters.elements.asks?.checked ? "game" : "",
     model: filters.elements.model?.value ?? "", level: filters.elements.level?.value ?? "", does: filters.elements.does?.value ?? "",
     category: filters.elements.category.value, sort: filters.elements.sort.value,
   });
@@ -435,7 +435,7 @@
   const does = { files: (app) => app.depth < 10 && app.reach === "files", deep: (app) => app.depth >= 10 };
   // "one": all but what is only for another model; "made-one": what is for that one.
   const suits = (app, model) => (model.startsWith("made-") ? app.model === model.slice(5) : !model || !app.only || app.model === model);
-  const fits = (app, now) => (!now.state || app.state === "up") && suits(app, now.model) && app.level >= Number(now.level) && (does[now.does]?.(app) ?? true);
+  const fits = (app, now) => (!now.state || app.state === "up") && (!now.asks || app.asks) && suits(app, now.model) && app.level >= Number(now.level) && (does[now.does]?.(app) ?? true);
 
   const more = document.querySelector(".more-of");
   // Where to begin, among the first rows until something is asked.
@@ -494,7 +494,7 @@
       list.insertBefore(begin, list.children[Number(list.dataset.begin)] ?? null);
     }
     // How many of these choices are made, on the button that hides them.
-    const chosen = [now.model, now.level, now.does, now.sort, now.state].filter(Boolean).length;
+    const chosen = [now.model, now.level, now.does, now.sort, now.state, now.asks].filter(Boolean).length;
     refine.querySelector("b").textContent = chosen || "";
     list.hidden = !shown.size;
     none.hidden = Boolean(shown.size);
@@ -506,6 +506,7 @@
   function reset(query) {
     filters.elements.q.value = query.get("q") || "";
     if (filters.elements.state) filters.elements.state.checked = query.get("state") === "up";
+    if (filters.elements.asks) filters.elements.asks.checked = query.get("asks") === "game";
     if (!choose(filters, "category", query.get("category") || "")) choose(filters, "category", "");
     for (const name of ["model", "level", "does", "sort"]) {
       const field = filters.elements[name];

@@ -189,6 +189,8 @@ def list_page(index: dict, console: str, language: str, catalog: dict, known: di
     if begin:
         rows.insert(min(BEGIN, len(rows)), f'<li class="apps-break">{begin}</li>')
     only = f'<label class="only"><input type="checkbox" name="state" value="up"><span>{catalog["filter_up"]}</span></label>' if console in MARKED else ""
+    if any(sheets.asks_game(app) for app in apps):
+        only += f'<label class="only"><input type="checkbox" name="asks" value="game"><span>{catalog["filter_game"]}</span></label>'
     return {
         "hero": f'<section class="hero hero-inner">\n    <h1>{heading(console, catalog)}</h1>\n    <p class="lede">{lede} <a class="lede-more" href="{home}formats/?console={console}">{catalog["gd_list"]}</a></p>\n    {devices.links(console, index["apps"], catalog, home)}\n    {picks_page.beside(index, console, language, catalog, known, home, root)}\n  </section>',
         "console": console, "only": only, "search_field": search_field(catalog), "chips": choice,
